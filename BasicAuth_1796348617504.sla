@@ -1,0 +1,32 @@
+{
+    "class_id": "com-snaplogic-snaps-apisuite-accounts-basicauthaccount",
+    "class_version": 1,
+    "migration_metadata": {
+        "source_org": "automation"
+    },
+    "property_map": {
+        "info": {
+            "label": {
+                "value": "BasicAuth_1796348617504"
+            },
+            "notes": {
+                "value": null
+            }
+        },
+        "settings": {
+            "password": {
+                "expression": false,
+                "fp": "78dec13fda1541f0a6b8b1a1c8e1923939e0dfb342c94beb0cc3f480611fd661",
+                "key": "account-cloud-managed",
+                "sym_iv": "GwILxTYaCAGMH1EhKTj4kw==",
+                "sym_key": "potLxLctTYm/jjHSslVPHOCvP4YoJmO/A6YMyUCGwEDeo5N8MRuDa7vmpH45u3rdzJSVZZhAiR3GCOW+TzXaTgrjKcleLRkBgvoCoV4gZjCO54+ExdbV/v0/myleSy8lIME5x7/5PDd4+jmYu3vAOTMSBliuDTdyNlRmPyfJCkdDy63CUenFN/bDZ33tgkjj12vTCefx103B+6NdsXvraQy+gQSKTGhNipJ50JtcoOE4smL5UKhYr5mnfUyG7MJTyHPaOgNJdgxefylKqnwoRBQaqMAdiKSAYe5yxaF0X9BJmVB39gOsxlEaniwS3qdmpb5wO5rwuEdBVX0p+/CRYA==",
+                "value": "9U9lCjPf0p13Kw/Kf4cK/g=="
+            },
+            "username": {
+                "expression": false,
+                "value": "testuser"
+            }
+        },
+        "view_serial": 100
+    }
+}
