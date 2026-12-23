@@ -18,13 +18,13 @@
                 "expression": false,
                 "fp": "78dec13fda1541f0a6b8b1a1c8e1923939e0dfb342c94beb0cc3f480611fd661",
                 "key": "account-cloud-managed",
-                "sym_iv": "xcDCoc0T90f0IMWUj/18tQ==",
-                "sym_key": "YFTi70mgWlqmYyuEIfEQ7y1b1wQPKdEBjdZb6oORwppdxMJw+ZgDUTX2PIeIcGdBc+pUTcE+shIYxWSjHiCawda0eWKecgRjKvnzKCGphib6g4dNX+NAVliHpVaay9v8YJCX89iUm1LZ2MeO16DjxcuszCcpM3FBla31cC+vrT5b15VshLDrJbhESHNPH5b6Rag983US/UDa7o5cZDXEgUYBBYSiAJiHIJhfN0Z5bCNaeOMCB59fQ/RLkg4VYzyBCW45Qh6BdPE1U7teUu+qGiEXPXLnE//Ctq7YaC6JHZnMzHlI4HuaWPDZ9993wyrfhfrAJMr7qUMpCUf3FQdP8A==",
-                "value": "J5pRh78b3Dj9V4e71DmBeA=="
+                "sym_iv": "wJnJqNsxL43XCT4oHpJhyQ==",
+                "sym_key": "Yxfz7Kz7ADSlihyfiRYgtnnsFZuSpzmQUh3iB4twI7Ixv8+0TXic1eChg4boVh7zu9CyT7/NhmTemL87FtIfGIEP/fQawam447rYiNZbZBENAzFodjLxsmr8chWVP1dTIMHBQVNI9cCe0P4QQJMsoKa8iHI5YgFOdlgnhTYUbrbyB+8h1CshY9OPl+zislEyKs9s/Yx1RPqUhAVp01xII+xLqcN+ouc4qUTbo1Z6s0gSpVogboOsWO1DOIKh+NGTPrGjRtcc0/IOF5KA8aMiNuDIrSF4xISL3Tilx8rwptXdCXThtYBL9dJaTCqYyzG3qtnPFtgcvXEpLzyUk5sDlQ==",
+                "value": "wXc3kjSnTrxvu+jEAVaCMA=="
             },
             "username": {
                 "expression": false,
-                "value": "testuser"
+                "value": "newusername"
             }
         },
         "view_serial": 100
